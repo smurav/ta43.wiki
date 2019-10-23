@@ -2,8 +2,8 @@
 
 ## Ссылки 
 
-1. (Компьютерные атаки на информационные ресурсы Российской Федерации: факты и цифры
-)[http://lib.itsec.ru/articles2/infseccompsetey/kompyuternye-ataki-na-informatsionnye-resursy-rossiyskoy-federatsii-fakty-i-tsifry]  
+1. [Компьютерные атаки на информационные ресурсы Российской Федерации: факты и цифры
+](http://lib.itsec.ru/articles2/infseccompsetey/kompyuternye-ataki-na-informatsionnye-resursy-rossiyskoy-federatsii-fakty-i-tsifry)  
 
 Типичная целевая атака состоит из четырех этапов:  
 1) вначале проводится разведка и первичный сбор информации о компании-мишени, сотрудниках и партнерах, моделируется процесс
